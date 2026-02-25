@@ -1,0 +1,17 @@
+<div class="upload-container">
+  <h2>Upload Drone Image</h2>
+
+  <input type="file" (change)="onFileSelected($event)" />
+
+  <div class="coordinates">
+    <label>Latitude: <input type="number" [(ngModel)]="geo_lat" /></label>
+    <label>Longitude: <input type="number" [(ngModel)]="geo_lng" /></label>
+    <label>Drone ID: <input type="number" [(ngModel)]="drone_id" /></label>
+  </div>
+
+  <button (click)="upload()">Upload & Detect</button>
+
+  <div class="result" *ngIf="result">
+    <p>{{ result }}</p>
+  </div>
+</div>
